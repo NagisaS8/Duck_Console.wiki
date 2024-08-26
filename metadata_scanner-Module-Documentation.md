@@ -168,6 +168,5 @@ Audio Scanner:
 
 Other Scanner:
 * `Last Modified` Date of last modification
-
 * `File Size` Size of the file
 * `Operating System` OS. Can be `WINDOWS`, `LINUX` or `UNKNOWN`
