@@ -60,7 +60,7 @@ Saves the current proxy pool to the JSON file specified in proxypool_path.
 ## Usage
 Here's a basic example of how to use the Manager class:
 
-```
+```python
 import variables
 from proxy_manager import Manager
 
