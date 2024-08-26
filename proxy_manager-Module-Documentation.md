@@ -14,7 +14,8 @@ Ensure these packages are installed in your environment before using the module.
 Variables
 `variables.PROXYSCRAPE_API_URL`: URL for the proxy API service.
 `variables.PROXY_TEST_URL`: URL used for testing proxy validity.
-Class: Manager
+
+Class: `Manager`
 Constructor
 `Manager(proxypool_path: str, max_requests_per_proxy: int, update_threshold=10) -> None`
 Parameters
