@@ -154,3 +154,20 @@ Image Scanner:
 * `GPS Longitude` (if possible) Longitude
 * `Latitude Reference` (if possible) can be N or S
 * `Longitude Reference` (if possible) can be E or W
+
+Video Scanner:
+* `Duration` Duration of the video
+* `Resolution` Resolution
+* `Frames Per Second` FPS
+
+Audio Scanner:
+* `Duration` Duration of the audio
+* `Bitrate` Bitrate of the audio in kbps
+* `Sample Rate` Sample rate in Hz
+* `Channels` Channels count
+
+Other Scanner:
+* `Last Modified` Date of last modification
+
+* `File Size` Size of the file
+* `Operating System` OS. Can be `WINDOWS`, `LINUX` or `UNKNOWN`
