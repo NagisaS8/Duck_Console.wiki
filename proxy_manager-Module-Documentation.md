@@ -1,24 +1,36 @@
 # Proxy Manager
+
+## Table of Contents
+- [Overview](#overview)
+- [Dependencies](#dependencies)
+- [Variables](#variables)
+- [Class: `Manager`](#class-manager)
+  - [Constructor](#constructor)
+  - [Parameters](#parameters)
+  - [Methods](#methods)
+- [Usage](#usage)
+- [Notes](#notes)
+
 ## Overview
 The proxy_manager.py module is designed to manage a pool of HTTP proxies for use in web scraping or other activities that require rotating proxies. It handles the retrieval of proxies, validation of their usability, and management of proxy usage limits.
 
 ## Dependencies
 This module requires the following Python packages:
 
-* requests
-* tqdm
-* json (part of Python standard library)
-* random (part of Python standard library)
-
-_Ensure these packages are installed in your environment before using the module._
+- `requests`
+- `tqdm`
+- `json` (part of Python standard library)
+- `random` (part of Python standard library)
 
 ## Variables
-* `variables.PROXYSCRAPE_API_URL`: URL for the proxy API service.
-* `variables.PROXY_TEST_URL`: URL used for testing proxy validity.
+- `variables.PROXYSCRAPE_API_URL`: URL for the proxy API service used to fetch proxy candidates.
+- `variables.PROXY_TEST_URL`: URL used for testing the validity of the proxies.
 
 ## Class: `Manager`
 ### Constructor
-`Manager(proxypool_path: str, max_requests_per_proxy: int, update_threshold=10) -> None`
+```python 
+Manager(proxypool_path: str, max_requests_per_proxy: int, update_threshold=10) -> None
+```
 
 ### Parameters
 * `proxypool_path (str)`: Path to the JSON file where the proxy pool is stored.
