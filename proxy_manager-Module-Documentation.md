@@ -57,20 +57,21 @@ Saves the current proxy pool to the JSON file specified in proxypool_path.
 Usage
 Here's a basic example of how to use the Manager class:
 
+```
+import variables
+from proxy_manager import Manager
 
-`import variables`
-`from proxy_manager import Manager`
+# Initialize the proxy manager
+proxy_manager = Manager(proxypool_path='path/to/proxypool.json', max_requests_per_proxy=100)
 
-`# Initialize the proxy manager`
-`proxy_manager = Manager(proxypool_path='path/to/proxypool.json', max_requests_per_proxy=100)`
+# Request a proxy
+proxy = proxy_manager.request_proxy()
+print("Using proxy:", proxy)
 
-`# Request a proxy`
-`proxy = proxy_manager.request_proxy()`
-`print("Using proxy:", proxy)`
-
-`# Make a request using the obtained proxy`
-`response = requests.get('http://example.com', proxies=proxy)`
-`print(response.text)`
+# Make a request using the obtained proxy
+response = requests.get('http://example.com', proxies=proxy)
+print(response.text)
+```
 
 Notes
 The proxy servers used in this module might occasionally get blocked or become inactive.
