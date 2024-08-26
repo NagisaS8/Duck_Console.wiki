@@ -3,7 +3,7 @@
 ## Table of Contents
 - [Overview](#overview)
 - [Dependencies](#dependencies)
-- [Variables](#variables)
+- [Configuration](#config)
 - [Class: `Manager`](#class-manager)
   - [Constructor](#constructor)
   - [Parameters](#parameters)
@@ -22,9 +22,10 @@ This module requires the following Python packages:
 - `json` (part of Python standard library)
 - `random` (part of Python standard library)
 
-## Variables
-- `variables.PROXYSCRAPE_API_URL`: URL for the proxy API service used to fetch proxy candidates.
-- `variables.PROXY_TEST_URL`: URL used for testing the validity of the proxies.
+## Config
+_Global configuration module `config.py`_
+- `config.PROXYSCRAPE_API_URL`: URL for the proxy API service used to fetch proxy candidates.
+- `config.PROXY_TEST_URL`: URL used for testing the validity of the proxies.
 
 ## Class: `Manager`
 ### Constructor
