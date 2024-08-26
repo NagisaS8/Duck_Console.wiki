@@ -27,7 +27,7 @@ _Global configuration module `config.py`_
 - `config.PROXYSCRAPE_API_URL`: URL for the proxy API service used to fetch proxy candidates.
 - `config.PROXY_TEST_URL`: URL used for testing the validity of the proxies.
 
-## Class Manager
+## Class `Manager`
 ### Constructor
 ```python 
 Manager(proxypool_path: str, max_requests_per_proxy: int, update_threshold=10) -> None
