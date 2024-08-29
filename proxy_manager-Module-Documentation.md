@@ -24,8 +24,8 @@ This module requires the following Python packages:
 
 ## Config
 _Global configuration module `config.py`_
-- `config.PROXYSCRAPE_API_URL`: URL for the proxy API service used to fetch proxy candidates.
-- `config.PROXY_TEST_URL`: URL used for testing the validity of the proxies.
+- `PROXYSCRAPE_API_URL`: URL for the proxy API service used to fetch proxy candidates.
+- `PROXY_TEST_URL`: URL used for testing the validity of the proxies.
 
 ## Class `Manager`
 ### Constructor
